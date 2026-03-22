@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.pkl
+*.ipynb
+.ipynb_checkpoints/
+myenv/
+venv/
+.venv/
+.env
+.git/
+.gitignore
+Dockerfile
+docker-compose.yml
+screenshots/
